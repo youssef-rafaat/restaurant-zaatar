@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-[#fbf8f4] text-stone-800 antialiased dark:bg-ink-950 dark:text-stone-100; }
+::selection { @apply bg-brand-200 text-brand-900; }
+.card { @apply rounded-3xl border border-stone-200/80 bg-white shadow-[0_18px_40px_-30px_rgba(28,25,23,0.35)] dark:border-white/10 dark:bg-ink-900; }
+.chip { @apply rounded-full border px-4 py-2 text-sm font-semibold transition; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.fade-in { animation: fadeIn .28s ease-out both; }
+.slide-up { animation: slideUp .3s cubic-bezier(.22,1,.36,1) both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes slideUp { from { transform: translateY(24px); opacity: .6; } to { transform: none; opacity: 1; } }
